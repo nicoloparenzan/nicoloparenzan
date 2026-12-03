@@ -1,16 +1,21 @@
-## Hi there 👋
+# Nicolò Parenzan
 
-<!--
-**nicoloparenzan/nicoloparenzan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Economics and Statistics student at the University of St Andrews (BSc Hons, 2025–2029).
 
-Here are some ideas to get you started:
+Sector Head, Fixed Income & Alternatives, St Andrews Investing Society.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+
+- Summer Analyst, Helikon Investments (Jun–Jul 2025)
+- Assistant Private Banker Intern, Banca Generali Private (Jun–Aug 2026)
+- Summer Intern, Banca Patrimoni Sella & C. (Jul–Aug 2024)
+
+## Publications
+
+- [MPS's Bold Takeover of Mediobanca Reshapes Italy's Banking Powerhouse](https://standrewseconomist.com/2026/03/13/mpss-bold-takeover-of-mediobanca-reshapes-italys-banking-powerhouse/), The St Andrews Economist, 2026
+- [Private Equity in the Financial Services sector](https://www.linkedin.com/posts/elphinstone-research-group_private-equity-in-financial-services-activity-7460818854512939008-S_IH), Elphinstone Research Group, 2026
+
+## Links
+
+- [LinkedIn](https://www.linkedin.com/in/nicoloparenzan/)
+- [ORCID](https://orcid.org/0009-0004-4360-2586)
